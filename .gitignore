@@ -1,0 +1,8 @@
+build/
+__pycache__/
+*.py[cod]
+_smoke_tmp/
+.venv/
+venv/
+.env
+*.log
